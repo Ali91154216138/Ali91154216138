@@ -12,7 +12,7 @@ I’m a PhD candidate. I study dynamical systems, I explore things and I build s
 - [Machine learning for dynamical systems](https://github.com/Ali91154216138/Machine-learning-for-dynamical-systems) — Explore how a neural network predicts the Hénon map and how sparse regression can recover equations from Lorenz trajectories.
 - [Mandelbrot and Julia Set Explorer](https://github.com/Ali91154216138/Mandelbrot-Explorer) — Trace orbits, zoom into fractals and animate a parameter along a polygon in this interactive research visualization.
 
-## Social & Fun
+## Software & fun
 
 - [SoundDrop](https://github.com/Ali91154216138/SoundDrop) — Extract a video’s soundtrack on Windows and save it as MP3, M4A or WAV.
 - [Hum to Piano](https://github.com/Ali91154216138/Hum-to-Piano) — Turn a hummed melody into a two-handed piano arrangement, edit the notes and export MIDI, WAV or MP3.
