@@ -14,6 +14,7 @@ I’m a PhD candidate. I study dynamical systems, I explore things and I build s
 
 ## Software & fun
 
+- [Vazhe](https://github.com/Ali91154216138/Vazhe) — Learn English from video subtitles with translations in six languages, short clips and Leitner flashcards. [Illustrated guide](https://ali91154216138.github.io/Vazhe/)
 - [SoundDrop](https://github.com/Ali91154216138/SoundDrop) — Extract a video’s soundtrack on Windows and save it as MP3, M4A or WAV.
 - [Hum to Piano](https://github.com/Ali91154216138/Hum-to-Piano) — Turn a hummed melody into a two-handed piano arrangement, edit the notes and export MIDI, WAV or MP3.
 - [StreetLens](https://github.com/Ali91154216138/StreetLens) — This [camera demo](https://streetlens-camera-49j2.deed.page/) detects vehicles, suggests possible models and shows estimated distances, gaps and Canadian asking-price ranges.
