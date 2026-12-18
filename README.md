@@ -1,6 +1,6 @@
 # Alireza Sharifi
 
-I’m a PhD candidate in mathematics at the University of Manitoba. I study how well a single simulated trajectory can represent a whole system.
+I’m a PhD candidate. I study dynamical systems, I explore things and I build softwares.
 
 ## Research
 
